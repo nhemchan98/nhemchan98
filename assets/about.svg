@@ -1,57 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="680" viewBox="0 0 760 680">
   <defs>
     <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563eb"/><stop offset=".52" stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/>
+      <stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#0891b2"/>
     </linearGradient>
     <linearGradient id="edgeGlow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2563eb" stop-opacity=".05"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".95"/><stop offset="1" stop-color="#06b6d4" stop-opacity=".05"/>
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".05"/><stop offset=".5" stop-color="#60a5fa" stop-opacity=".8"/><stop offset="1" stop-color="#0891b2" stop-opacity=".05"/>
     </linearGradient>
     <radialGradient id="ambient" cx="85%" cy="12%" r="80%">
-      <stop offset="0" stop-color="#1d4ed8" stop-opacity=".13"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/>
+      <stop offset="0" stop-color="#1d4ed8" stop-opacity=".10"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/>
     </radialGradient>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <style>
       .code{font:500 23px 'Courier New',monospace}
-      .plain{fill:#e2e8f0}.purple{fill:#c084fc}.yellow{fill:#facc15}.cyan{fill:#67e8f9}.muted{fill:#64748b}
+      .plain{fill:#dbeafe}.keyword{fill:#93c5fd}.string{fill:#fbbf24}.muted{fill:#64748b}
       .line{opacity:0;animation:reveal .55s ease-out forwards}
       .l1{animation-delay:.2s}.l2{animation-delay:.55s}.l3{animation-delay:.9s}.l4{animation-delay:1.25s}
       .l5{animation-delay:1.6s}.l6{animation-delay:1.95s}.l7{animation-delay:2.3s}.l8{animation-delay:2.65s}
       .l9{animation-delay:3s}.l10{animation-delay:3.35s}.l11{animation-delay:3.7s}
       .cursor{animation:blink 1s steps(2,start) infinite}
-      .edge{stroke-dasharray:36 2000;animation:trace 6s linear infinite}
-      .status{animation:pulse 2.4s ease-in-out infinite}
-      .scan{animation:scan 5s ease-in-out infinite}
-      @keyframes reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+      .edge{stroke-dasharray:34 2000;animation:trace 7s linear infinite}
+      .status{animation:pulse 2.8s ease-in-out infinite}
+      @keyframes reveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
       @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-      @keyframes trace{to{stroke-dashoffset:-2036}}
+      @keyframes trace{to{stroke-dashoffset:-2034}}
       @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-      @keyframes scan{0%,100%{opacity:0;transform:translateY(0)}45%,55%{opacity:.12}50%{transform:translateY(470px)}}
-      @media (prefers-reduced-motion:reduce){.line,.cursor,.edge,.status,.scan{animation:none;opacity:1}}
+      @media (prefers-reduced-motion:reduce){.line,.cursor,.edge,.status{animation:none;opacity:1}}
     </style>
   </defs>
   <rect x="5" y="5" width="750" height="670" rx="20" fill="#0d1117" stroke="#26364b" stroke-width="2"/>
   <rect x="14" y="14" width="732" height="652" rx="15" fill="#0b1020" stroke="url(#frame)" stroke-width="2"/>
   <rect x="14" y="14" width="732" height="652" rx="15" fill="url(#ambient)"/>
-  <rect x="14" y="14" width="732" height="652" rx="15" fill="none" stroke="url(#edgeGlow)" stroke-width="3" class="edge" filter="url(#glow)"/>
+  <rect x="14" y="14" width="732" height="652" rx="15" fill="none" stroke="url(#edgeGlow)" stroke-width="2.5" class="edge" filter="url(#glow)"/>
   <circle cx="48" cy="52" r="9" fill="#ff5f57"/><circle cx="78" cy="52" r="9" fill="#febc2e"/><circle cx="108" cy="52" r="9" fill="#28c840"/>
   <text x="650" y="58" class="muted" font-family="monospace" font-size="18">profile.ts</text>
   <path d="M30 86H730" stroke="#243449" stroke-width="1.5"/>
-  <rect x="28" y="100" width="704" height="520" fill="#38bdf8" opacity=".025" class="scan"/>
   <g class="code">
-    <text x="48" y="150" class="line l1"><tspan class="purple">const</tspan><tspan class="plain"> engineer = {</tspan></text>
-    <text x="92" y="198" class="line l2"><tspan class="plain">name: </tspan><tspan class="yellow">"Nhem Chan"</tspan><tspan class="plain">,</tspan></text>
-    <text x="92" y="246" class="line l3"><tspan class="plain">role: </tspan><tspan class="yellow">"Full-Stack Developer"</tspan><tspan class="plain">,</tspan></text>
-    <text x="92" y="294" class="line l4"><tspan class="plain">location: </tspan><tspan class="yellow">"Cambodia"</tspan><tspan class="plain">,</tspan></text>
+    <text x="48" y="150" class="line l1"><tspan class="keyword">const</tspan><tspan class="plain"> engineer = {</tspan></text>
+    <text x="92" y="198" class="line l2"><tspan class="plain">name: </tspan><tspan class="string">"Nhem Chan"</tspan><tspan class="plain">,</tspan></text>
+    <text x="92" y="246" class="line l3"><tspan class="plain">role: </tspan><tspan class="string">"Full-Stack Developer"</tspan><tspan class="plain">,</tspan></text>
+    <text x="92" y="294" class="line l4"><tspan class="plain">location: </tspan><tspan class="string">"Cambodia"</tspan><tspan class="plain">,</tspan></text>
     <text x="92" y="342" class="line l5"><tspan class="plain">builds: [</tspan></text>
-    <text x="138" y="390" class="line l6"><tspan class="yellow">"Web Apps"</tspan><tspan class="plain">, </tspan><tspan class="yellow">"Backend APIs"</tspan><tspan class="plain">,</tspan></text>
-    <text x="138" y="438" class="line l7"><tspan class="yellow">"AI-powered Tools"</tspan></text>
+    <text x="138" y="390" class="line l6"><tspan class="string">"Web Applications"</tspan><tspan class="plain">,</tspan></text>
+    <text x="138" y="438" class="line l7"><tspan class="string">"Backend APIs"</tspan><tspan class="plain">, </tspan><tspan class="string">"Business Systems"</tspan></text>
     <text x="92" y="486" class="line l8"><tspan class="plain">],</tspan></text>
-    <text x="92" y="534" class="line l9"><tspan class="plain">focus: [</tspan><tspan class="yellow">"Engineering"</tspan><tspan class="plain">,</tspan></text>
-    <text x="138" y="582" class="line l10"><tspan class="yellow">"AI"</tspan><tspan class="plain">, </tspan><tspan class="yellow">"Automation"</tspan><tspan class="plain">]</tspan></text>
+    <text x="92" y="534" class="line l9"><tspan class="plain">focus: [</tspan><tspan class="string">"Software Engineering"</tspan><tspan class="plain">,</tspan></text>
+    <text x="138" y="582" class="line l10"><tspan class="string">"Automation"</tspan><tspan class="plain">]</tspan></text>
     <text x="48" y="630" class="line l11 plain">};</text>
   </g>
   <rect x="82" y="608" width="14" height="27" rx="1" fill="#60a5fa" class="cursor"/>
-  <circle cx="710" cy="630" r="5" fill="#22d3ee" class="status"/>
+  <circle cx="710" cy="630" r="5" fill="#60a5fa" class="status"/>
 </svg>

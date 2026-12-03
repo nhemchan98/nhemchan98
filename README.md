@@ -82,21 +82,21 @@ These are the public repositories I verified are available to visitors.
 | [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) | Astro + Tailwind CSS + TypeScript portfolio, with project case studies and a GitHub Pages deployment workflow |
 | [Mongkol Studio](https://github.com/nhemchan98/mongkol) | Electron desktop-app workspace; the root package scripts include development and Windows/macOS build commands |
 
-## Selected Live Projects
+## Selected Product Work
 
-The following product links are listed in the portfolio project's source catalog.
+A few products and deployments featured in my portfolio. These links are product demos, not claims that their source code is public.
 
-| Project | Link |
-|---|---|
-| **VoxStudio** | [voxapp.pro](https://voxapp.pro/) |
-| **KCut** | [kcut.net](https://www.kcut.net/) |
-| **KCUT Pay** | [Railway deployment](https://kcutpay-production.up.railway.app/#home) |
-| **KONGCI** | [kongci.pp.ua](https://www.kongci.pp.ua/) |
-| **KCut Live 24/7** | [kcut.live](https://kcut.live/) |
+| Project | What it does | Demo |
+|---|---|---|
+| **VoxStudio** | Windows-based AI documentary and animation production studio | [Open](https://voxapp.pro/) |
+| **KCut** | AI-assisted video editing product | [Open](https://www.kcut.net/) |
+| **KCUT Pay** | Multi-store ABA PayWay / KHQR payment workflow | [Open](https://kcutpay-production.up.railway.app/#home) |
+| **KONGCI** | Multi-business management system | [Open](https://www.kongci.pp.ua/) |
+| **KCut Live 24/7** | YouTube live-stream loop management | [Open](https://kcut.live/) |
 
-[Explore the portfolio and project case studies →](https://nhemchan98.github.io)
+For project context and visual case studies, visit the [portfolio](https://nhemchan98.github.io).
 
-> Note: Only public repositories are listed above as repositories. Private repositories are not presented as publicly accessible code, and no repository link is guessed.
+> **Source and visibility note:** Product descriptions above are based on the portfolio project's project catalog. A live demo does not imply that its source repository is public.
 
 ## Currently Exploring
 

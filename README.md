@@ -77,10 +77,26 @@ I value clean architecture, thoughtful engineering, and continuous learning.
 
 These are the public repositories I verified are available to visitors. I prioritize projects with readable documentation and a clear way to understand or run the software.
 
-| Repository | Verified details |
-|---|---|
-| [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) | Astro + Tailwind CSS + TypeScript portfolio, with project case studies and a GitHub Pages deployment workflow |
-| [Mongkol Studio](https://github.com/nhemchan98/mongkol) | Khmer wedding slideshow and intro maker built with Electron, Rust, and FFmpeg; includes 100 wedding styles, a multi-track timeline, Khmer calendar support, and Windows/macOS build scripts |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/nhemchan98/nhemchan98.github.io">
+    <img src="./assets/card-personal-portfolio.svg" alt="Nhem Chan Personal Portfolio — Astro, Tailwind CSS and TypeScript" width="100%">
+  </a>
+  <p><strong><a href="https://github.com/nhemchan98/nhemchan98.github.io">Personal Portfolio</a></strong></p>
+  <p>Astro · Tailwind CSS · TypeScript</p>
+  <p>Personal website featuring project case studies, toolkit, production gallery, and GitHub Pages deployment.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/nhemchan98/mongkol">
+    <img src="./assets/card-mongkol-studio.svg" alt="Mongkol Studio — Electron, Rust and FFmpeg" width="100%">
+  </a>
+  <p><strong><a href="https://github.com/nhemchan98/mongkol">Mongkol Studio</a></strong></p>
+  <p>Electron · Rust · FFmpeg</p>
+  <p>Khmer wedding slideshow and intro maker with 100 styles, a multi-track timeline, Khmer calendar support, and Windows/macOS build scripts.</p>
+</td>
+</tr>
+</table>
 
 ## Selected Product Work
 

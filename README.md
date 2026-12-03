@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/nhemchan-banner.png" alt="Nhem Chan — Developer, AI & Automation" width="100%">
+<img src="./assets/nhemchan-banner.png" alt="Nhem Chan — Developer, Software Engineering & Automation" width="100%">
 
 </div>
 
@@ -102,8 +102,8 @@ A few products and deployments featured in my portfolio. These links are product
 
 | Project | What it does | Demo |
 |---|---|---|
-| **VoxStudio** | Windows-based AI documentary and animation production studio | [Open](https://voxapp.pro/) |
-| **KCut** | AI-assisted video editing product | [Open](https://www.kcut.net/) |
+| **VoxStudio** | Windows-based documentary and animation production studio | [Open](https://voxapp.pro/) |
+| **KCut** | Video editing product | [Open](https://www.kcut.net/) |
 | **KCUT Pay** | Multi-store ABA PayWay / KHQR payment workflow | [Open](https://kcutpay-production.up.railway.app/#home) |
 | **KONGCI** | Multi-business management system | [Open](https://www.kongci.pp.ua/) |
 | **KCut Live 24/7** | YouTube live-stream loop management | [Open](https://kcut.live/) |
@@ -114,7 +114,7 @@ For project context and visual case studies, visit the [portfolio](https://nhemc
 
 ## Currently Exploring
 
-- Practical AI engineering, local LLMs, and Khmer language technologies
+- Software engineering, automation, and Khmer language technologies
 - Reliable API architecture and backend system design
 - Automation with TypeScript, Python, and Telegram
 - Docker, deployment workflows, and cloud infrastructure

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/nhemchan-banner.gif" alt="Nhem Chan — Developer, AI & Automation" width="100%">
+<img src="./assets/nhemchan-banner.png" alt="Nhem Chan — Developer, AI & Automation" width="100%">
 
 # NHEM CHAN
 

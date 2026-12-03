@@ -35,7 +35,7 @@ I design and develop **web applications, backend services, developer tools, and 
 ## Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,redis,js,ts,react,nextjs,astro,tailwind,html,css,nodejs,sqlite,docker,git,github,windows&perline=8&theme=dark" alt="Technology stack icons: Python, PostgreSQL, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS, Node.js, SQLite, Docker, Git, GitHub, and Windows">
+  <img src="https://skillicons.dev/icons?i=python,postgres,js,ts,react,nextjs,astro,tailwind,html,css,nodejs,sqlite,docker,git,github&perline=8&theme=dark" alt="Technology stack icons: Python, PostgreSQL, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS, Node.js, Python, PostgreSQL, SQLite, Docker, Git, and GitHub">
 </p>
 
 <p align="center">

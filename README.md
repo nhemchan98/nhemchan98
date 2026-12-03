@@ -10,7 +10,7 @@
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
 Hi, I'm **Nhem Chan**, a **Full-Stack Developer and Software Engineer** based in Cambodia.
 
@@ -22,7 +22,7 @@ I build **web applications, backend APIs, AI-powered tools, and business systems
 - <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> Developing products across **e-commerce, business management and desktop applications**
 
 </td>
-<td width="45%" valign="middle" align="center">
+<td width="50%" valign="middle" align="center">
   <img src="./assets/about.svg" alt="Code-style profile illustration showing Nhem Chan's name, role and engineering focus" width="100%">
 </td>
 </tr>

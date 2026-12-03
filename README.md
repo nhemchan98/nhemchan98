@@ -63,7 +63,7 @@ These are public repositories with source code and documentation available to vi
 
 <table>
 <tr>
-<td width="33.33%" valign="top">
+<td width="50%" valign="top">
   <a href="https://github.com/nhemchan98/mongkol">
     <img src="./assets/card-mongkol-studio.svg" alt="Mongkol Studio — Electron, Rust and FFmpeg" width="100%">
   </a>
@@ -71,7 +71,7 @@ These are public repositories with source code and documentation available to vi
   <p>Electron · Rust · FFmpeg</p>
   <p>Khmer wedding slideshow and intro maker with 100 styles, a multi-track timeline, Khmer calendar support, and Windows/macOS build scripts.</p>
 </td>
-<td width="33.33%" valign="top">
+<td width="50%" valign="top">
   <a href="https://github.com/nhemchan98/Downloader-FSR">
     <img src="./assets/card-downloader-fsr.svg" alt="Downloader FSR — Electron, React and TypeScript" width="100%">
   </a>
@@ -79,7 +79,9 @@ These are public repositories with source code and documentation available to vi
   <p>Electron · React · TypeScript</p>
   <p>Windows desktop media downloader with a download queue, format selection, MP3 extraction, and FFmpeg integration.</p>
 </td>
-<td width="33.33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
   <a href="https://github.com/nhemchan98/nhemchan98.github.io">
     <img src="./assets/card-personal-portfolio.svg" alt="Nhem Chan Personal Portfolio — Astro, Tailwind CSS and TypeScript" width="100%">
   </a>
@@ -87,6 +89,7 @@ These are public repositories with source code and documentation available to vi
   <p>Astro · Tailwind CSS · TypeScript</p>
   <p>Personal website featuring project case studies, toolkit, production gallery, and GitHub Pages deployment.</p>
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

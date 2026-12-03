@@ -2,16 +2,6 @@
 
 <img src="./assets/nhemchan-banner.png" alt="Nhem Chan — Developer, AI & Automation" width="100%">
 
-# NHEM CHAN
-
-### Full-Stack Developer · Software Engineer
-
-**Building practical software, backend systems, and intelligent automation.**
-
-[Portfolio](https://nhemchan98.github.io) · [GitHub](https://github.com/nhemchan98) · [Email](mailto:nhem.chan.98@gmail.com) · [Telegram](https://t.me/nhemchan)
-
-🇰🇭 Cambodia
-
 </div>
 
 ---

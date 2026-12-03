@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Nhem Chan — Personal Developer Portfolio</title>
+  <desc id="desc">A dark navy and blue project card for Nhem Chan's portfolio, built with Astro, Tailwind CSS and TypeScript and deployed on GitHub Pages.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#102f54"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#168bff" stop-opacity=".38"/><stop offset="1" stop-color="#42d6e8" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#168bff"/><stop offset="1" stop-color="#44d8e8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="560" rx="30" fill="url(#bg)"/>
+  <circle cx="1020" cy="110" r="250" fill="url(#glow)"/>
+  <path d="M0 440 C250 360 390 600 700 450 S1040 390 1200 460" fill="none" stroke="#2d77b8" stroke-opacity=".22" stroke-width="2"/>
+  <g opacity=".22" stroke="#7abfff"><path d="M810 0V560M900 0V560M990 0V560M1080 0V560M1170 0V560"/><path d="M760 90H1200M760 180H1200M760 270H1200M760 360H1200M760 450H1200"/></g>
+  <rect x="64" y="58" width="190" height="38" rx="19" fill="#123d68" stroke="#2e8fe8"/>
+  <circle cx="86" cy="77" r="5" fill="#53d7e8"/>
+  <text x="104" y="83" fill="#b9e7ff" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">FEATURED PROJECT</text>
+  <text x="64" y="194" fill="#f4f8ff" font-family="Inter,Arial,sans-serif" font-size="66" font-weight="800">Personal Portfolio</text>
+  <text x="68" y="244" fill="#b6cbe0" font-family="Inter,Arial,sans-serif" font-size="27">Nhem Chan · Software Engineering Showcase</text>
+  <text x="68" y="314" fill="#dcecff" font-family="Inter,Arial,sans-serif" font-size="22">Project case studies · Toolkit · Live production</text>
+  <g transform="translate(68 372)" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">
+    <rect width="92" height="42" rx="10" fill="#123d68"/><text x="46" y="27" text-anchor="middle" fill="#d9edff">ASTRO</text>
+    <rect x="106" width="180" height="42" rx="10" fill="#123d68"/><text x="196" y="27" text-anchor="middle" fill="#d9edff">TAILWIND CSS</text>
+    <rect x="300" width="154" height="42" rx="10" fill="#123d68"/><text x="377" y="27" text-anchor="middle" fill="#d9edff">TYPESCRIPT</text>
+  </g>
+  <g transform="translate(820 154)">
+    <rect width="300" height="238" rx="18" fill="#07101d" stroke="#3a8ed0" stroke-width="2"/>
+    <rect x="14" y="14" width="272" height="26" rx="7" fill="#142b44"/>
+    <circle cx="29" cy="27" r="4" fill="#f27b78"/><circle cx="43" cy="27" r="4" fill="#e8c66b"/><circle cx="57" cy="27" r="4" fill="#61c995"/>
+    <rect x="18" y="56" width="264" height="70" rx="10" fill="#102c49"/>
+    <text x="34" y="82" fill="#6fc9ed" font-family="monospace" font-size="12">HELLO, I'M</text>
+    <text x="34" y="108" fill="#f4f8ff" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="800">NHEM CHAN</text>
+    <rect x="18" y="140" width="80" height="78" rx="8" fill="#123d68"/>
+    <rect x="108" y="140" width="80" height="78" rx="8" fill="#123d68"/>
+    <rect x="198" y="140" width="84" height="78" rx="8" fill="#123d68"/>
+    <path d="M34 192l16-22 16 12 15-20M124 192l16-14 16 7 15-22M214 192l16-20 16 11 17-17" fill="none" stroke="#57c7e7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="64" y="510" fill="#83a9c9" font-family="Inter,Arial,sans-serif" font-size="17" letter-spacing="1.5">NHEM CHAN  /  PERSONAL WEBSITE</text>
+  <path d="M1090 500h46" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+</svg>

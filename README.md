@@ -28,9 +28,6 @@ I design and develop **web applications, backend services, developer tools, and 
 </tr>
 </table>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nhemchan98/nhemchan98/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%">
-</p>
 
 ## Technology Stack
 
@@ -41,15 +38,6 @@ I design and develop **web applications, backend services, developer tools, and 
 <p align="center">
   <img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono">
   <img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon">
-</p>
-
-### Additional Experience
-
-<p>
-  <img src="https://img.shields.io/badge/vMix-111111?style=flat-square" alt="vMix">
-  <img src="https://img.shields.io/badge/RTMP-9146FF?style=flat-square" alt="RTMP">
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/Networking-0EA5E9?style=flat-square" alt="Networking">
 </p>
 
 ## Featured Repositories

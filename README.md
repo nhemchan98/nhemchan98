@@ -129,6 +129,10 @@ For project context and visual case studies, visit the [portfolio](https://nhemc
 <img src="https://github-readme-stats.vercel.app/api?username=nhemchan98&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top programming languages">
 
+<br><br>
+
+<img src="https://raw.githubusercontent.com/nhemchan98/nhemchan98/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%">
+
 </div>
 
 ## Connect

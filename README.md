@@ -59,25 +59,33 @@ I design and develop **web applications, backend services, developer tools, and 
 
 ## Featured Repositories
 
-These are the public repositories I verified are available to visitors. I prioritize projects with readable documentation and a clear way to understand or run the software.
+These are public repositories with source code and documentation available to visitors.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/nhemchan98/nhemchan98.github.io">
-    <img src="./assets/card-personal-portfolio.svg" alt="Nhem Chan Personal Portfolio — Astro, Tailwind CSS and TypeScript" width="100%">
-  </a>
-  <p><strong><a href="https://github.com/nhemchan98/nhemchan98.github.io">Personal Portfolio</a></strong></p>
-  <p>Astro · Tailwind CSS · TypeScript</p>
-  <p>Personal website featuring project case studies, toolkit, production gallery, and GitHub Pages deployment.</p>
-</td>
-<td width="50%" valign="top">
+<td width="33.33%" valign="top">
   <a href="https://github.com/nhemchan98/mongkol">
     <img src="./assets/card-mongkol-studio.svg" alt="Mongkol Studio — Electron, Rust and FFmpeg" width="100%">
   </a>
   <p><strong><a href="https://github.com/nhemchan98/mongkol">Mongkol Studio</a></strong></p>
   <p>Electron · Rust · FFmpeg</p>
   <p>Khmer wedding slideshow and intro maker with 100 styles, a multi-track timeline, Khmer calendar support, and Windows/macOS build scripts.</p>
+</td>
+<td width="33.33%" valign="top">
+  <a href="https://github.com/nhemchan98/Downloader-FSR">
+    <img src="./assets/card-downloader-fsr.svg" alt="Downloader FSR — Electron, React and TypeScript" width="100%">
+  </a>
+  <p><strong><a href="https://github.com/nhemchan98/Downloader-FSR">Downloader FSR</a></strong></p>
+  <p>Electron · React · TypeScript</p>
+  <p>Windows desktop media downloader with a download queue, format selection, MP3 extraction, and FFmpeg integration.</p>
+</td>
+<td width="33.33%" valign="top">
+  <a href="https://github.com/nhemchan98/nhemchan98.github.io">
+    <img src="./assets/card-personal-portfolio.svg" alt="Nhem Chan Personal Portfolio — Astro, Tailwind CSS and TypeScript" width="100%">
+  </a>
+  <p><strong><a href="https://github.com/nhemchan98/nhemchan98.github.io">Personal Portfolio</a></strong></p>
+  <p>Astro · Tailwind CSS · TypeScript</p>
+  <p>Personal website featuring project case studies, toolkit, production gallery, and GitHub Pages deployment.</p>
 </td>
 </tr>
 </table>
@@ -94,8 +102,8 @@ These are the public repositories I verified are available to visitors. I priori
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nhemchan98&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top programming languages">
+<img src="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top programming languages">
 
 <br><br>
 

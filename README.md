@@ -73,21 +73,30 @@ I value clean architecture, practical solutions, and continuous learning.
   <img src="https://img.shields.io/badge/Networking-0EA5E9?style=flat-square" alt="Networking">
 </p>
 
-## Selected Projects
+## Featured Repositories
 
-A selection of projects and systems I have built or am actively developing.
+These are the public repositories I verified are available to visitors.
 
-| Project | Description |
+| Repository | Verified details |
 |---|---|
-| **KNG Electronics** | E-commerce and business management solutions for an electronics store |
-| **MBMS** | Multi-business management system architecture and workflows |
-| **Warehouse Stock Manager** | Inventory movement and warehouse operations management |
-| **Telegram Research Bot** | AI-assisted research and Telegram automation |
-| **Weather Telegram Bot** | Weather updates and automated notifications |
-| **Clone Voice Studio V2** | Khmer text-to-speech experimentation and voice generation pipeline |
-| **MP4Box Splitter** | Desktop utility for splitting video files |
+| [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) | Astro + Tailwind CSS + TypeScript portfolio, with project case studies and a GitHub Pages deployment workflow |
+| [Mongkol Studio](https://github.com/nhemchan98/mongkol) | Electron desktop-app workspace; the root package scripts include development and Windows/macOS build commands |
 
-[Explore all repositories →](https://github.com/nhemchan98?tab=repositories)
+## Selected Live Projects
+
+The following product links are listed in the portfolio project's source catalog.
+
+| Project | Link |
+|---|---|
+| **VoxStudio** | [voxapp.pro](https://voxapp.pro/) |
+| **KCut** | [kcut.net](https://www.kcut.net/) |
+| **KCUT Pay** | [Railway deployment](https://kcutpay-production.up.railway.app/#home) |
+| **KONGCI** | [kongci.pp.ua](https://www.kongci.pp.ua/) |
+| **KCut Live 24/7** | [kcut.live](https://kcut.live/) |
+
+[Explore the portfolio and project case studies →](https://nhemchan98.github.io)
+
+> Note: Only public repositories are listed above as repositories. Private repositories are not presented as publicly accessible code, and no repository link is guessed.
 
 ## Currently Exploring
 

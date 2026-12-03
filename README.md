@@ -2,7 +2,7 @@
 
 <img src="./assets/nhemchan-banner.gif" alt="Nhem Chan — Developer, AI & Automation" width="100%">
 
-# Nhem Chan
+# NHEM CHAN
 
 ### Full-Stack Developer · Software Engineer
 
@@ -75,12 +75,12 @@ I value clean architecture, practical solutions, and continuous learning.
 
 ## Featured Repositories
 
-These are the public repositories I verified are available to visitors.
+These are the public repositories I verified are available to visitors. I prioritize projects with readable documentation and a clear way to understand or run the software.
 
 | Repository | Verified details |
 |---|---|
 | [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) | Astro + Tailwind CSS + TypeScript portfolio, with project case studies and a GitHub Pages deployment workflow |
-| [Mongkol Studio](https://github.com/nhemchan98/mongkol) | Electron desktop-app workspace; the root package scripts include development and Windows/macOS build commands |
+| [Mongkol Studio](https://github.com/nhemchan98/mongkol) | Khmer wedding slideshow and intro maker built with Electron, Rust, and FFmpeg; includes 100 wedding styles, a multi-track timeline, Khmer calendar support, and Windows/macOS build scripts |
 
 ## Selected Product Work
 
@@ -94,7 +94,7 @@ A few products and deployments featured in my portfolio. These links are product
 | **KONGCI** | Multi-business management system | [Open](https://www.kongci.pp.ua/) |
 | **KCut Live 24/7** | YouTube live-stream loop management | [Open](https://kcut.live/) |
 
-For project context and visual case studies, visit the [portfolio](https://nhemchan98.github.io).
+For project context and visual case studies, visit the [portfolio](https://nhemchan98.github.io). For source code, start with the public [Mongkol Studio](https://github.com/nhemchan98/mongkol) and [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) repositories.
 
 > **Source and visibility note:** Product descriptions above are based on the portfolio project's project catalog. A live demo does not imply that its source repository is public.
 

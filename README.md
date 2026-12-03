@@ -18,7 +18,7 @@ I design and develop **web applications, backend services, developer tools, and 
 
 - <img src="./assets/icons/code.svg" width="18" height="18" alt="Code" align="absmiddle"> Building modern web applications with **TypeScript, JavaScript, React, Next.js, Astro, and Node.js**
 - <img src="./assets/icons/server.svg" width="18" height="18" alt="Backend" align="absmiddle"> Developing **REST APIs, authentication systems, database-driven services, and integrations** using PostgreSQL and Neon
-- <img src="./assets/icons/brain-circuit.svg" width="18" height="18" alt="AI" align="absmiddle"> Exploring **software architecture, automation, and Khmer language technologies**
+- <img src="./assets/icons/brain-circuit.svg" width="18" height="18" alt="Engineering" align="absmiddle"> Exploring **software architecture, automation, and Khmer language technologies**
 - <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> Building practical products across **e-commerce, business management, and desktop applications**
 
 </td>

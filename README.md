@@ -35,12 +35,12 @@ I design and develop **web applications, backend services, developer tools, and 
 ## Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,redis,js,ts,react,nextjs,astro,tailwind,html,css,nodejs,sqlite,docker,git,github&perline=8&theme=dark" alt="Technology stack icons: Python, PostgreSQL, MySQL, Redis, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS, Node.js, SQLite, Docker, Git, and GitHub">
+  <img src="https://skillicons.dev/icons?i=python,postgres,js,ts,react,nextjs,astro,tailwind,html,css,nodejs,sqlite,docker,git,github&perline=8&theme=dark" alt="Technology stack icons: Python, PostgreSQL, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS, Node.js, SQLite, Docker, Git, and GitHub">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono">
-  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" alt="Neon">
+  <img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono">
+  <img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon">
 </p>
 
 ### Additional Experience

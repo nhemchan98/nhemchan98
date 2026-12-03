@@ -24,16 +24,6 @@ My work spans **web application development, backend engineering, AI-powered too
 
 I value clean architecture, thoughtful engineering, and continuous learning.
 
-## Focus Areas
-
-| Area | What I build |
-|---|---|
-| **Full-Stack Engineering** | Responsive web applications, dashboards, and e-commerce platforms |
-| **Backend & API Engineering** | REST APIs, authentication, database architecture, and integrations |
-| **AI & Intelligent Automation** | AI-powered tools, LLM integrations, and automated workflows |
-| **Business & Data Systems** | Inventory, warehouse, and multi-business management platforms |
-| **Infrastructure & Media Systems** | IT infrastructure, networking, and live production workflows |
-
 ## Technology
 
 ### Frontend

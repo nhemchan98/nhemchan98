@@ -16,10 +16,10 @@ Hi, I'm **Nhem Chan**, a **Full-Stack Developer and Software Engineer** based in
 
 I build **web applications, backend APIs, AI-powered tools, and business systems**. I enjoy turning practical problems into reliable software, exploring how systems work underneath, and improving the way technology supports people and businesses.
 
-- 💻 Building with **TypeScript, JavaScript, React, Next.js, Astro and Node.js**
-- ⚙️ Working on **REST APIs, authentication, PostgreSQL, Neon and automation**
-- 🤖 Exploring **AI engineering, LLM integrations and Khmer language technologies**
-- 🚀 Developing products across **e-commerce, business management and desktop applications**
+- <img src="./assets/icons/code.svg" width="18" height="18" alt="Code" align="absmiddle"> Building with **TypeScript, JavaScript, React, Next.js, Astro and Node.js**
+- <img src="./assets/icons/server.svg" width="18" height="18" alt="Backend" align="absmiddle"> Working on **REST APIs, authentication, PostgreSQL, Neon and automation**
+- <img src="./assets/icons/brain-circuit.svg" width="18" height="18" alt="AI" align="absmiddle"> Exploring **AI engineering, LLM integrations and Khmer language technologies**
+- <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> Developing products across **e-commerce, business management and desktop applications**
 
 </td>
 <td width="45%" valign="middle" align="center">

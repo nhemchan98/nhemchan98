@@ -31,13 +31,30 @@ I design and develop **web applications, backend services, developer tools, and 
 
 ## Technology Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,postgres,js,ts,react,nextjs,astro,tailwind,html,css,nodejs,sqlite,rust,electron,ffmpeg,docker,git,github&perline=8&theme=dark" alt="Technology stack icons: Python, PostgreSQL, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, CSS, Node.js, SQLite, Rust, Electron, FFmpeg, Docker, Git, and GitHub">
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,html,css&perline=8&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, and CSS">
 </p>
 
-<p align="center">
+### Backend & Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,sqlite&perline=4&theme=dark" alt="Python, Node.js, PostgreSQL, and SQLite">
   <img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono">
   <img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon">
+</p>
+
+### Desktop & Media
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,electron,ffmpeg&perline=3&theme=dark" alt="Rust, Electron, and FFmpeg">
+</p>
+
+### Tools & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github&perline=3&theme=dark" alt="Docker, Git, and GitHub">
 </p>
 
 ## Featured Repositories

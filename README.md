@@ -18,11 +18,29 @@
 
 ## About
 
-I'm **Nhem Chan**, a Full-Stack Developer and Software Engineer focused on building practical, maintainable software that solves real-world problems.
+<table>
+<tr>
+<td width="55%" valign="top">
 
-My work spans **web application development, backend engineering, AI-powered tools, business systems, and workflow automation**. I also bring hands-on experience in IT infrastructure, networking, and live production.
+Hi, I'm **Nhem Chan**, a **Full-Stack Developer and Software Engineer** based in Cambodia.
 
-I value clean architecture, thoughtful engineering, and continuous learning.
+I build **web applications, backend APIs, AI-powered tools, and business systems**. I enjoy turning practical problems into reliable software, exploring how systems work underneath, and improving the way technology supports people and businesses.
+
+- 💻 Building with **TypeScript, JavaScript, React, Next.js, Astro and Node.js**
+- ⚙️ Working on **REST APIs, authentication, PostgreSQL, Neon and automation**
+- 🤖 Exploring **AI engineering, LLM integrations and Khmer language technologies**
+- 🚀 Developing products across **e-commerce, business management and desktop applications**
+
+</td>
+<td width="45%" valign="middle" align="center">
+  <img src="./assets/about.svg" alt="Code-style profile illustration showing Nhem Chan's name, role and engineering focus" width="100%">
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nhemchan98/nhemchan98/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%">
+</p>
 
 ## Technology
 

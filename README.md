@@ -32,7 +32,7 @@ I design and develop **web applications, backend services, developer tools, and 
   <img src="https://raw.githubusercontent.com/nhemchan98/nhemchan98/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%">
 </p>
 
-## Technology
+## Technology Stack
 
 ### Frontend
 <p>

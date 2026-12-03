@@ -18,21 +18,21 @@
 
 ## About
 
-I'm **Nhem Chan**, a developer interested in turning real-world problems into useful, maintainable software.
+I'm **Nhem Chan**, a Full-Stack Developer and Software Engineer focused on building practical, maintainable software that solves real-world problems.
 
-My work focuses on **full-stack development, backend engineering, AI-assisted tools, and workflow automation**. I also bring hands-on experience in IT support, networking, and live production — areas that have shaped how I approach troubleshooting and building reliable systems.
+My work spans **web application development, backend engineering, AI-powered tools, business systems, and workflow automation**. I also bring hands-on experience in IT infrastructure, networking, and live production.
 
-I value clean architecture, practical solutions, and continuous learning.
+I value clean architecture, thoughtful engineering, and continuous learning.
 
 ## Focus Areas
 
 | Area | What I build |
 |---|---|
-| **Full-Stack Development** | Responsive web applications, dashboards, and e-commerce systems |
-| **Backend Engineering** | REST APIs, authentication, database design, and integrations |
-| **AI & Automation** | AI-assisted workflows, local LLM experiments, and Telegram bots |
-| **Business Systems** | Inventory, warehouse, and multi-business management tools |
-| **IT & Live Production** | Windows troubleshooting, networking, vMix, and streaming workflows |
+| **Full-Stack Engineering** | Responsive web applications, dashboards, and e-commerce platforms |
+| **Backend & API Engineering** | REST APIs, authentication, database architecture, and integrations |
+| **AI & Intelligent Automation** | AI-powered tools, LLM integrations, and automated workflows |
+| **Business & Data Systems** | Inventory, warehouse, and multi-business management platforms |
+| **Infrastructure & Media Systems** | IT infrastructure, networking, and live production workflows |
 
 ## Technology
 
@@ -117,7 +117,7 @@ For project context and visual case studies, visit the [portfolio](https://nhemc
 
 ## Connect
 
-I'm always interested in useful technology, thoughtful engineering, and opportunities to build something meaningful.
+I'm interested in building useful technology, solving practical engineering challenges, and collaborating on meaningful software projects.
 
 <div align="center">
 
@@ -130,6 +130,6 @@ I'm always interested in useful technology, thoughtful engineering, and opportun
 
 **BUILD · LEARN · ENGINEER · AUTOMATE**
 
-<sub>Last updated: December 2026 · Made in Cambodia 🇰🇭</sub>
+<sub>Made in Cambodia 🇰🇭</sub>
 
 </div>

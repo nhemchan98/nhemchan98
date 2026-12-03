@@ -65,22 +65,6 @@ These are the public repositories I verified are available to visitors. I priori
 </tr>
 </table>
 
-## Selected Product Work
-
-A few products and deployments featured in my portfolio. These links are product demos, not claims that their source code is public.
-
-| Project | What it does | Demo |
-|---|---|---|
-| **VoxStudio** | Windows-based documentary and animation production studio | [Open](https://voxapp.pro/) |
-| **KCut** | Video editing product | [Open](https://www.kcut.net/) |
-| **KCUT Pay** | Multi-store ABA PayWay / KHQR payment workflow | [Open](https://kcutpay-production.up.railway.app/#home) |
-| **KONGCI** | Multi-business management system | [Open](https://www.kongci.pp.ua/) |
-| **KCut Live 24/7** | YouTube live-stream loop management | [Open](https://kcut.live/) |
-
-For project context and visual case studies, visit the [portfolio](https://nhemchan98.github.io). For source code, start with the public [Mongkol Studio](https://github.com/nhemchan98/mongkol) and [Personal Portfolio](https://github.com/nhemchan98/nhemchan98.github.io) repositories.
-
-> **Source and visibility note:** Product descriptions above are based on the portfolio project's project catalog. A live demo does not imply that its source repository is public.
-
 ## Currently Exploring
 
 - Software engineering, automation, and Khmer language technologies

@@ -23,7 +23,7 @@ I design and develop **web applications, backend services, developer tools, and 
 
 </td>
 <td width="50%" valign="middle" align="center">
-  <img src="./assets/about.svg" alt="Animated code-style profile illustration" width="100%">
+  <img src="https://raw.githubusercontent.com/gist/i330z/76321b8be37cd29720bbaf781c09dbfa/raw/92cbc180c0d91f75a9cec806d6935fc94ff58a26/code.gif" alt="Developer humor GIF — My code is working" width="100%">
 </td>
 </tr>
 </table>

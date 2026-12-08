@@ -12,14 +12,13 @@
 <tr>
 <td width="50%" valign="top">
 
-Hi, I'm **Nhem Chan**, a **Full-Stack Developer and Software Engineer** based in Cambodia.
+Hi, I'm **Nhem Chan**, a **Full-Stack Developer** based in Cambodia.
 
-I design and develop **web applications, backend services, developer tools, and business systems**. My focus is on transforming real-world requirements into reliable, scalable, and maintainable software.
+I build **web applications, REST APIs, and business systems** with a focus on clean architecture and reliable software.
 
-- <img src="./assets/icons/code.svg" width="18" height="18" alt="Code" align="absmiddle"> Building modern web applications with **TypeScript, JavaScript, React, Next.js, Astro, and Node.js**
-- <img src="./assets/icons/server.svg" width="18" height="18" alt="Backend" align="absmiddle"> Developing **REST APIs, authentication systems, database-driven services, and integrations** using PostgreSQL and Neon
-- <img src="./assets/icons/brain-circuit.svg" width="18" height="18" alt="Engineering" align="absmiddle"> Exploring **software architecture, automation, and Khmer language technologies**
-- <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> Building practical products across **e-commerce, business management, and desktop applications**
+- <img src="./assets/icons/code.svg" width="18" height="18" alt="Code" align="absmiddle"> **Frontend:** TypeScript, React, Next.js, Astro
+- <img src="./assets/icons/server.svg" width="18" height="18" alt="Backend" align="absmiddle"> **Backend:** Node.js, Hono, PostgreSQL, Neon
+- <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> **Building:** E-commerce, business tools, and desktop apps
 
 </td>
 <td width="50%" valign="middle" align="center">

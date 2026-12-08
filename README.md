@@ -34,7 +34,7 @@ I build **web applications, REST APIs, and business systems** with a focus on cl
 
 </div>
 
-## Technology Stack
+## Stack
 
 ### Frontend
 

@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/nhemchan-banner.png" alt="Nhem Chan — Developer, Software Engineering & Automation" width="100%">
-
 </div>
 
 ---

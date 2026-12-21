@@ -51,4 +51,5 @@ jobs:
           git add profile/stats.svg profile/top-langs.svg
           git diff --cached --quiet && exit 0
           git commit -m "chore: update GitHub profile statistics"
+          git pull --rebase origin main
           git push

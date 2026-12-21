@@ -43,63 +43,42 @@ I build **web applications, REST APIs, and business systems**, focusing on clean
 
 ## Stack
 
-Technologies I use to design, build, and ship software.
+Technologies I use to build and ship software.
 
-### Frontend
+<div align="center">
 
 <table>
-<tr align="center">
-<td width="20%"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="76" height="76" alt="Next.js"><br><strong>Next.js</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="76" height="76" alt="React"><br><strong>React</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="76" height="76" alt="Tailwind CSS"><br><strong>Tailwind CSS</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="76" height="76" alt="Astro"><br><strong>Astro</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="76" height="76" alt="TypeScript"><br><strong>TypeScript</strong></td>
+<tr>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="68" height="68" alt="Next.js"><br><strong>Next.js</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="68" height="68" alt="React"><br><strong>React</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="68" height="68" alt="Tailwind CSS"><br><strong>Tailwind CSS</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="68" height="68" alt="Astro"><br><strong>Astro</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="68" height="68" alt="TypeScript"><br><strong>TypeScript</strong></td>
 </tr>
-<tr align="center">
-<td><img src="https://skillicons.dev/icons?i=js&theme=dark" width="76" height="76" alt="JavaScript"><br><strong>JavaScript</strong></td>
-<td><img src="https://skillicons.dev/icons?i=html&theme=dark" width="76" height="76" alt="HTML5"><br><strong>HTML5</strong></td>
-<td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="76" height="76" alt="CSS3"><br><strong>CSS3</strong></td>
-<td></td>
-<td></td>
+<tr>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="68" height="68" alt="JavaScript"><br><strong>JavaScript</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="68" height="68" alt="HTML5"><br><strong>HTML5</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="68" height="68" alt="CSS3"><br><strong>CSS3</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="68" height="68" alt="Node.js"><br><strong>Node.js</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="68" height="68" alt="Python"><br><strong>Python</strong></td>
+</tr>
+<tr>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="68" height="68" alt="PostgreSQL"><br><strong>PostgreSQL</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="68" height="68" alt="SQLite"><br><strong>SQLite</strong></td>
+<td width="20%" align="center" valign="middle"><img src="./assets/icons/hono-tile.svg" width="68" height="68" alt="Hono"><br><strong>Hono</strong></td>
+<td width="20%" align="center" valign="middle"><img src="./assets/icons/neon-tile.svg" width="68" height="68" alt="Neon"><br><strong>Neon</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="68" height="68" alt="Rust"><br><strong>Rust</strong></td>
+</tr>
+<tr>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="68" height="68" alt="Electron"><br><strong>Electron</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://cdn.simpleicons.org/ffmpeg/00ADEF" width="68" height="68" alt="FFmpeg"><br><strong>FFmpeg</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="68" height="68" alt="Docker"><br><strong>Docker</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="68" height="68" alt="Git"><br><strong>Git</strong></td>
+<td width="20%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="68" height="68" alt="GitHub"><br><strong>GitHub</strong></td>
 </tr>
 </table>
 
-### Backend & Data
-
-<table>
-<tr align="center">
-<td width="20%"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="76" height="76" alt="Node.js"><br><strong>Node.js</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="76" height="76" alt="Python"><br><strong>Python</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="76" height="76" alt="PostgreSQL"><br><strong>PostgreSQL</strong></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="76" height="76" alt="SQLite"><br><strong>SQLite</strong></td>
-<td width="20%"><img src="./assets/icons/hono-tile.svg" width="76" height="76" alt="Hono"><br><strong>Hono</strong></td>
-</tr>
-<tr align="center">
-<td><img src="./assets/icons/neon-tile.svg" width="76" height="76" alt="Neon"><br><strong>Neon</strong></td>
-<td></td><td></td><td></td><td></td>
-</tr>
-</table>
-
-### Desktop & Media
-
-<table>
-<tr align="center">
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="76" height="76" alt="Rust"><br><strong>Rust</strong></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="76" height="76" alt="Electron"><br><strong>Electron</strong></td>
-<td width="33.33%"><img src="https://cdn.simpleicons.org/ffmpeg/00ADEF" width="76" height="76" alt="FFmpeg"><br><strong>FFmpeg</strong></td>
-</tr>
-</table>
-
-### Tools & Infrastructure
-
-<table>
-<tr align="center">
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="76" height="76" alt="Docker"><br><strong>Docker</strong></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="76" height="76" alt="Git"><br><strong>Git</strong></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="76" height="76" alt="GitHub"><br><strong>GitHub</strong></td>
-</tr>
-</table>
-
+</div>
 ## Currently Exploring
 
 - Software architecture, reliable API design, and database engineering

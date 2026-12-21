@@ -43,31 +43,62 @@ I build **web applications, REST APIs, and business systems**, focusing on clean
 
 ## Stack
 
+A focused set of technologies I use to build web products, backend services, and desktop applications.
+
 ### Frontend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,html,css&perline=8&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, HTML, and CSS">
-</p>
+<table>
+<tr align="center">
+<td width="20%"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript"><br><sub>TypeScript</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"><br><sub>React</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js"><br><sub>Next.js</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="48" height="48" alt="Astro"><br><sub>Astro</sub></td>
+</tr>
+<tr align="center">
+<td><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
+<td><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5"><br><sub>HTML5</sub></td>
+<td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3"><br><sub>CSS3</sub></td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 ### Backend & Data
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,sqlite&perline=4&theme=dark" alt="Python, Node.js, PostgreSQL, and SQLite">
-  <img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono">
-  <img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon">
-</p>
+<table>
+<tr align="center">
+<td width="20%"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js"><br><sub>Node.js</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" height="48" alt="SQLite"><br><sub>SQLite</sub></td>
+<td width="20%"><img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono"><br><sub>Hono</sub></td>
+</tr>
+<tr align="center">
+<td><img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon"><br><sub>Neon</sub></td>
+<td></td><td></td><td></td><td></td>
+</tr>
+</table>
 
 ### Desktop & Media
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,electron,ffmpeg&perline=3&theme=dark" alt="Rust, Electron, and FFmpeg">
-</p>
+<table>
+<tr align="center">
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" height="48" alt="Rust"><br><sub>Rust</sub></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="48" height="48" alt="Electron"><br><sub>Electron</sub></td>
+<td width="33.33%"><img src="https://cdn.simpleicons.org/ffmpeg/00ADEF" width="48" height="48" alt="FFmpeg"><br><sub>FFmpeg</sub></td>
+</tr>
+</table>
 
 ### Tools & Infrastructure
 
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github&perline=3&theme=dark" alt="Docker, Git, and GitHub">
-</p>
+<table>
+<tr align="center">
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker"><br><sub>Docker</sub></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git"><br><sub>Git</sub></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub"><br><sub>GitHub</sub></td>
+</tr>
+</table>
 
 ## Currently Exploring
 

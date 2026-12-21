@@ -86,14 +86,10 @@ I build **web applications, REST APIs, and business systems**, focusing on clean
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF">
-    <img src="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF" alt="GitHub statistics for nhemchan98" width="100%">
-  </a>
+  <img src="./profile/stats.svg" alt="GitHub statistics for nhemchan98" width="100%">
 </td>
 <td width="50%" valign="top">
-  <a href="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top programming languages for nhemchan98" width="100%">
-  </a>
+  <img src="./profile/top-langs.svg" alt="Top programming languages for nhemchan98" width="100%">
 </td>
 </tr>
 </table>

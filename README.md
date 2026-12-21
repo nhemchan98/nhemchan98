@@ -72,6 +72,13 @@ I build **web applications, REST APIs, and business systems** with a focus on cl
 
 <div align="center">
 
+<img src="./assets/github-activity-radar.svg" alt="GitHub activity radar chart based on public indexed search results" width="100%">
+
+</div>
+
+
+<div align="center">
+
 <img src="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics">
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top programming languages">
 

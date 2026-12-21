@@ -43,22 +43,22 @@ I build **web applications, REST APIs, and business systems**, focusing on clean
 
 ## Stack
 
-A focused set of technologies I use to build web products, backend services, and desktop applications.
+Technologies I use to design, build, and ship software.
 
 ### Frontend
 
 <table>
 <tr align="center">
-<td width="20%"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript"><br><sub>JavaScript</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript"><br><sub>TypeScript</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React"><br><sub>React</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" height="48" alt="Next.js"><br><sub>Next.js</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="48" height="48" alt="Astro"><br><sub>Astro</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="76" height="76" alt="Next.js"><br><strong>Next.js</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="76" height="76" alt="React"><br><strong>React</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="76" height="76" alt="Tailwind CSS"><br><strong>Tailwind CSS</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=astro&theme=dark" width="76" height="76" alt="Astro"><br><strong>Astro</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="76" height="76" alt="TypeScript"><br><strong>TypeScript</strong></td>
 </tr>
 <tr align="center">
-<td><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" height="48" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td>
-<td><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5"><br><sub>HTML5</sub></td>
-<td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3"><br><sub>CSS3</sub></td>
+<td><img src="https://skillicons.dev/icons?i=js&theme=dark" width="76" height="76" alt="JavaScript"><br><strong>JavaScript</strong></td>
+<td><img src="https://skillicons.dev/icons?i=html&theme=dark" width="76" height="76" alt="HTML5"><br><strong>HTML5</strong></td>
+<td><img src="https://skillicons.dev/icons?i=css&theme=dark" width="76" height="76" alt="CSS3"><br><strong>CSS3</strong></td>
 <td></td>
 <td></td>
 </tr>
@@ -68,14 +68,14 @@ A focused set of technologies I use to build web products, backend services, and
 
 <table>
 <tr align="center">
-<td width="20%"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" height="48" alt="Node.js"><br><sub>Node.js</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
-<td width="20%"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" height="48" alt="SQLite"><br><sub>SQLite</sub></td>
-<td width="20%"><img src="./assets/icons/hono-tile.svg" width="48" height="48" alt="Hono"><br><sub>Hono</sub></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="76" height="76" alt="Node.js"><br><strong>Node.js</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="76" height="76" alt="Python"><br><strong>Python</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="76" height="76" alt="PostgreSQL"><br><strong>PostgreSQL</strong></td>
+<td width="20%"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="76" height="76" alt="SQLite"><br><strong>SQLite</strong></td>
+<td width="20%"><img src="./assets/icons/hono-tile.svg" width="76" height="76" alt="Hono"><br><strong>Hono</strong></td>
 </tr>
 <tr align="center">
-<td><img src="./assets/icons/neon-tile.svg" width="48" height="48" alt="Neon"><br><sub>Neon</sub></td>
+<td><img src="./assets/icons/neon-tile.svg" width="76" height="76" alt="Neon"><br><strong>Neon</strong></td>
 <td></td><td></td><td></td><td></td>
 </tr>
 </table>
@@ -84,9 +84,9 @@ A focused set of technologies I use to build web products, backend services, and
 
 <table>
 <tr align="center">
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="48" height="48" alt="Rust"><br><sub>Rust</sub></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="48" height="48" alt="Electron"><br><sub>Electron</sub></td>
-<td width="33.33%"><img src="https://cdn.simpleicons.org/ffmpeg/00ADEF" width="48" height="48" alt="FFmpeg"><br><sub>FFmpeg</sub></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="76" height="76" alt="Rust"><br><strong>Rust</strong></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=electron&theme=dark" width="76" height="76" alt="Electron"><br><strong>Electron</strong></td>
+<td width="33.33%"><img src="https://cdn.simpleicons.org/ffmpeg/00ADEF" width="76" height="76" alt="FFmpeg"><br><strong>FFmpeg</strong></td>
 </tr>
 </table>
 
@@ -94,9 +94,9 @@ A focused set of technologies I use to build web products, backend services, and
 
 <table>
 <tr align="center">
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker"><br><sub>Docker</sub></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git"><br><sub>Git</sub></td>
-<td width="33.33%"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub"><br><sub>GitHub</sub></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="76" height="76" alt="Docker"><br><strong>Docker</strong></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="76" height="76" alt="Git"><br><strong>Git</strong></td>
+<td width="33.33%"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="76" height="76" alt="GitHub"><br><strong>GitHub</strong></td>
 </tr>
 </table>
 

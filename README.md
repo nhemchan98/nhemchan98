@@ -1,30 +1,39 @@
 <div align="center">
 
+# NHEM CHAN
+
+**Full-Stack Developer · Software Engineer**
+
+Building reliable web applications, backend services, and practical business software.
+
+[Portfolio](https://nhemchan98.github.io) · [GitHub](https://github.com/nhemchan98) · [Email](mailto:nhem.chan.98@gmail.com) · [Telegram](https://t.me/nhemchan)
+
+🇰🇭 Cambodia
+
 </div>
 
 ---
 
-## About
+## About Me
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="56%" valign="middle">
 
-Hi, I'm **Nhem Chan**, a **Full-Stack Developer** based in Cambodia.
+Hi, I'm **Nhem Chan**, a Full-Stack Developer based in Cambodia.
 
-I build **web applications, REST APIs, and business systems** with a focus on clean architecture and reliable software.
+I build **web applications, REST APIs, and business systems**, focusing on clean architecture, maintainability, and practical results.
 
-- <img src="./assets/icons/code.svg" width="18" height="18" alt="Code" align="absmiddle"> **Frontend:** TypeScript, React, Next.js, Astro
-- <img src="./assets/icons/server.svg" width="18" height="18" alt="Backend" align="absmiddle"> **Backend:** Node.js, Hono, PostgreSQL, Neon
-- <img src="./assets/icons/rocket.svg" width="18" height="18" alt="Products" align="absmiddle"> **Building:** E-commerce, business tools, and desktop apps
+- **Frontend:** TypeScript, React, Next.js, Astro
+- **Backend:** Node.js, Hono, PostgreSQL, Neon
+- **Products:** E-commerce, business tools, and desktop applications
 
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="44%" valign="middle" align="center">
   <img src="https://raw.githubusercontent.com/gist/i330z/76321b8be37cd29720bbaf781c09dbfa/raw/92cbc180c0d91f75a9cec806d6935fc94ff58a26/code.gif" alt="Developer humor GIF — My code is working" width="100%">
 </td>
 </tr>
 </table>
-
 
 <div align="center">
 
@@ -62,31 +71,38 @@ I build **web applications, REST APIs, and business systems** with a focus on cl
 
 ## Currently Exploring
 
-- Software engineering, automation, and Khmer language technologies
-- Reliable API architecture and backend system design
+- Software architecture, reliable API design, and database engineering
 - Automation with TypeScript, Python, and Telegram
-- Docker, deployment workflows, and cloud infrastructure
-- Desktop application development and media processing
+- Docker, CI/CD, cloud deployment, and desktop media processing
 
 ## GitHub Activity
 
 <div align="center">
 
-<img src="./assets/github-activity-radar.svg" alt="GitHub activity radar chart based on public indexed search results" width="100%">
+<img src="./assets/github-activity-radar.svg" alt="GitHub activity snapshot based on public indexed search results" width="100%">
 
 </div>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF">
+    <img src="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=2DD4BF" alt="GitHub statistics for nhemchan98" width="100%">
+  </a>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top programming languages for nhemchan98" width="100%">
+  </a>
+</td>
+</tr>
+</table>
 
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=nhemchan98&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nhemchan98&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top programming languages">
-
-</div>
+<sub>Activity snapshot values are based on public indexed search results, not lifetime contribution totals. Dynamic stats cards are provided by GitHub Stats Extended.</sub>
 
 ## Connect
 
-I'm interested in building useful technology, solving practical engineering challenges, and collaborating on meaningful software projects.
+For collaboration, software projects, or technical discussions:
 
 <div align="center">
 
